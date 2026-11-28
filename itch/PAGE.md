@@ -1,7 +1,7 @@
 # itch.io page — CHROMA-SYNTAX (Game Off 2026)
 
 **Title:** CHROMA-SYNTAX
-**Short description / tagline (≤ 80 chars):** Shift form. Outrun the flood. Descend into the bones beneath the city.
+**Short description / tagline (≤ 80 chars):** They took your sister to feed a caged god. Climb to the cathedral and take her back.
 **Classification:** Game · **Kind:** Downloadable · **Platforms:** Windows
 **Genre:** Platformer · **Tags:** 2.5D, pixel-art, dark, atmospheric, stealth, cinematic, godot, shapeshifter, game-off-2026
 **Cover:** `itch/cover_630x500.png` · **Screenshots:** `itch/shot1_flood.png` … `itch/shot6_combo.png`
