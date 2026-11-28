@@ -14,7 +14,7 @@ const PAD_BUTTONS := {
 	"left": [JOY_BUTTON_DPAD_LEFT], "right": [JOY_BUTTON_DPAD_RIGHT], "down": [JOY_BUTTON_DPAD_DOWN],
 }
 
-var lang := "uk"
+var lang := "en"          # типово — англійська (джем, міжнародні гравці); UA — у налаштуваннях
 var volume := 0.8
 var fullscreen := false
 var post_fx := true

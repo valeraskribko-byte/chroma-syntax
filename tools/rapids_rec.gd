@@ -16,6 +16,8 @@ func _run() -> void:
 	await process_frame
 	var st = root.get_node("Settings")
 	st.consequences = false
+	if OS.has_environment("LANG_EN"):
+		st.lang = "en"
 	st.level = 9
 	st.cam_zoom = 1.8
 	main = load("res://scenes/main.tscn").instantiate()
