@@ -10,8 +10,10 @@ for y in range(H):
         px[x, y] = (min(r + int(120 * k), 255), min(g + int(70 * k), 255), min(b + int(150 * k), 255))
 cv = bg.convert('RGBA')
 
-def place(path, h, xy, alpha=1.0, tint=None, fade=0.0):
+def place(path, h, xy, alpha=1.0, tint=None, fade=0.0, flip=False):
     im = Image.open(path).convert('RGBA')
+    if flip:
+        im = im.transpose(Image.FLIP_LEFT_RIGHT)
     im = im.resize((int(im.width * h / im.height), h), Image.LANCZOS)
     a = im.split()[3]
     if tint:
@@ -25,11 +27,11 @@ def place(path, h, xy, alpha=1.0, tint=None, fade=0.0):
     im.putalpha(a.point(lambda v: int(v * alpha)))
     cv.alpha_composite(im, xy)
 
-place('art/busts/metis.png', 560, (230, -40), 0.78, (90, 50, 140))
+place('art/busts/metis.png', 480, (232, -18), 0.8, (90, 50, 140), fade=0.3, flip=True)   # бог дивиться на героїв, голова цілком у кадрі
 glow = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-ImageDraw.Draw(glow).ellipse([330, 170, 520, 360], fill=(255, 220, 160, 70))
+ImageDraw.Draw(glow).ellipse([370, 190, 560, 380], fill=(255, 220, 160, 70))
 cv.alpha_composite(glow.filter(ImageFilter.GaussianBlur(40)))
-place('art/busts/lira.png', 200, (372, 182), 0.9, (60, 120, 170), fade=0.35)
+place('art/busts/lira.png', 200, (420, 214), 0.9, (60, 120, 170), fade=0.35)
 place('art/busts/rein.png', 400, (-70, 130))
 vig = Image.new('L', (W, H), 0); vd = ImageDraw.Draw(vig)
 for y in range(H):
@@ -47,5 +49,5 @@ for o, col in [(4, (40, 10, 60)), (2, (255, 80, 170))]:
 d.text((W // 2, 432), 'CHROMA-SYNTAX', font=F, fill=(110, 240, 230), anchor='mm')
 d.text((W // 2, 472), 'They took your sister to feed a caged god.', font=f2, fill=(235, 230, 245), anchor='mm', stroke_width=2, stroke_fill=(0, 0, 0))
 cv = cv.convert('RGB')
-cv.save(sys.argv[2])
+cv.save(sys.argv[2] if len(sys.argv) > 2 else 'itch/cover_630x500.png')
 cv.resize((1260, 1000), Image.LANCZOS).save(sys.argv[1])
