@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://lko85psb6gon"
-path="res://.godot/imported/decal_sheet.png-46241e2d0e55ad289b47775477dbe1e2.ctex"
+uid="uid://ck3l0syb8mlo0"
+path="res://.godot/imported/shot2_rapids.png-a451dc6bf910b36497cfe06762337fc0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/source/bg/decal_sheet.png"
-dest_files=["res://.godot/imported/decal_sheet.png-46241e2d0e55ad289b47775477dbe1e2.ctex"]
+source_file="res://itch/shot2_rapids.png"
+dest_files=["res://.godot/imported/shot2_rapids.png-a451dc6bf910b36497cfe06762337fc0.ctex"]
 
 [params]
 

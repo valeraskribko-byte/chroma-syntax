@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chhlldx6tr0mj"
-path="res://.godot/imported/run_12_orig.png-88fddf2cfbc112c27580e6c6b17f40f7.ctex"
+uid="uid://chioxt66ah1iq"
+path="res://.godot/imported/shot6_combo.png-551c9a76a9e7a39edc1c07660788bdd7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/sprites/rein/run_12_orig.png"
-dest_files=["res://.godot/imported/run_12_orig.png-88fddf2cfbc112c27580e6c6b17f40f7.ctex"]
+source_file="res://itch/shot6_combo.png"
+dest_files=["res://.godot/imported/shot6_combo.png-551c9a76a9e7a39edc1c07660788bdd7.ctex"]
 
 [params]
 

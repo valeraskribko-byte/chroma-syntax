@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbprb2ny357q3"
-path="res://.godot/imported/oven_run12.png-5758da0ae653b5a1596fdd7778b70a61.ctex"
+uid="uid://dybs2ce6qgl76"
+path="res://.godot/imported/shot5_hunter.png-33f7e447acba6562846617deaa4eebb9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/source/sprites/oven_run12.png"
-dest_files=["res://.godot/imported/oven_run12.png-5758da0ae653b5a1596fdd7778b70a61.ctex"]
+source_file="res://itch/shot5_hunter.png"
+dest_files=["res://.godot/imported/shot5_hunter.png-33f7e447acba6562846617deaa4eebb9.ctex"]
 
 [params]
 

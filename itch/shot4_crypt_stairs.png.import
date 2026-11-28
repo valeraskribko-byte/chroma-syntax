@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt707r4v4sb3n"
-path="res://.godot/imported/rein_run12.png-801ba12c7ba2e7ae4ba7927da2328ff2.ctex"
+uid="uid://t8tss8nkfo2i"
+path="res://.godot/imported/shot4_crypt_stairs.png-bb2ff4f4fddc9bb802fa78f04a7ce62a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/source/sprites/rein_run12.png"
-dest_files=["res://.godot/imported/rein_run12.png-801ba12c7ba2e7ae4ba7927da2328ff2.ctex"]
+source_file="res://itch/shot4_crypt_stairs.png"
+dest_files=["res://.godot/imported/shot4_crypt_stairs.png-bb2ff4f4fddc9bb802fa78f04a7ce62a.ctex"]
 
 [params]
 

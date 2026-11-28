@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvpa7v25lhxm6"
-path="res://.godot/imported/oven_sheet.png-25011b11c33f473ea9c1249195d570e4.ctex"
+uid="uid://dh2qd53t84kv"
+path="res://.godot/imported/shot3_cistern.png-1f1f0adac1e9780d1776e7a9d0cba26c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/source/sprites/oven_sheet.png"
-dest_files=["res://.godot/imported/oven_sheet.png-25011b11c33f473ea9c1249195d570e4.ctex"]
+source_file="res://itch/shot3_cistern.png"
+dest_files=["res://.godot/imported/shot3_cistern.png-1f1f0adac1e9780d1776e7a9d0cba26c.ctex"]
 
 [params]
 
